@@ -6,6 +6,7 @@ The `.bashrc` file is a script that runs every time a new terminal session is st
 
 * [Automatic Installation](https://github.com/digitalxs/dxsbash/wiki/Automatic-Installation)
 * [Manual Installation](https://github.com/digitalxs/dxsbash/wiki/Manual-Installation)
+* [List of Commands](https://github.com/digitalxs/dxsbash/wiki/Commands)
 
 ### Initial Setup and System Checks
 
