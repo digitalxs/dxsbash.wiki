@@ -159,4 +159,3 @@ apacheconfig - edit apache configuration
 phpconfig - edit php configuration file (ERROR)
 mysqlconfig - edit MySQL configuration
 trim - Trim leading and trailing spaces (for scripts)
-# dxsbash
