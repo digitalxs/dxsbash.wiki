@@ -1,4 +1,4 @@
-To install automatically, use the following command:
+##  To install automatically
 
 ```
 git clone --depth=1 https://github.com/digitalxs/dxsbash.git
