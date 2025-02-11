@@ -1,12 +1,12 @@
 ### Update system
 
-`install [package]` - updates all repositories and software
-`update` - updates all repositories and software
-`upgrade` - upgrade distro
-`remove` [package name] - remove specified package
-`removeall` [package name] - purge specified package (removes config files too)
-`historypkg` - show history of installs
-`searchpkg` - search packages
+* `install [package]` - updates all repositories and software
+* `update` - updates all repositories and software
+* `upgrade` - upgrade distro
+* `remove` [package name] - remove specified package
+* `removeall` [package name] - purge specified package (removes config files too)
+* `historypkg` - show history of installs
+* `searchpkg` - search packages
 
 
 ### General Alias
