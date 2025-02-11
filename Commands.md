@@ -10,29 +10,29 @@
 
 
 ### General Alias
-`alert [text]` - Add an "alert" alias for long running commands. Use like so: sleep 10; alert
-`ebrc` - edit this .bashrc
-`hlp` - Show help for this .bashrc file - UNDER development
-`da` - Show date
-`password` - generate list of random passwords
+* `alert [text]` - Add an "alert" alias for long running commands. Use like so: sleep 10; alert
+* `ebrc` - edit this .bashrc
+* `hlp` - Show help for this .bashrc file - UNDER development
+* `da` - Show date
+* `password` - generate list of random passwords
 
 
 ### Alias to modified commands
-cp='cp -i' - copy 
-mv='mv -i' - move
-rm='rm -iv' - remove
-delete='rm -rfi' - remove with options
-mkdir='mkdir -p' - create directory
-ps='ps auxf'
-ping='ping -c 10'
-less='less -R'
-cls='clear'
-apt-get='sudo apt-get' - escalates privileges
-multitail='multitail --no-repeat -c'
-freshclam='sudo freshclam' - update anti-virus
-vi='vim' - editor vim
-svi='sudo vi'
-vis='vim "+set si"'
+* cp='cp -i' - copy 
+* mv='mv -i' - move
+* rm='rm -iv' - remove
+* delete='rm -rfi' - remove with options
+* mkdir='mkdir -p' - create directory
+* ps='ps auxf'
+* ping='ping -c 10'
+* less='less -R'
+* cls='clear'
+* apt-get='sudo apt-get' - escalates privileges
+* multitail='multitail --no-repeat -c'
+* freshclam='sudo freshclam' - update anti-virus
+* vi='vim' - editor vim
+* svi='sudo vi'
+* vis='vim "+set si"'
 
 ### Git related commands
 gs='git status'
