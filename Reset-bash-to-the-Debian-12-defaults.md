@@ -7,9 +7,9 @@ First, let's understand what we're working with - the bash configuration files i
 Here's how to reset these to Debian 12 defaults:
 
 First, let's back up your existing files in case you need them later:
-cd /home/[user]
+`cd /home/[user]
 mkdir bash_backup
-cp .bashrc .profile .bash_logout bash_backup/
+cp .bashrc .profile .bash_logout bash_backup/`
 
 Now, let's copy the default files from /etc/skel/. This directory contains the default configuration files that Debian uses when creating new users:
 cp /etc/skel/.bashrc /home/[user]/
