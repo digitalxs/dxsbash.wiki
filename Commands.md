@@ -12,7 +12,7 @@
 ### General Alias
 * `alert [text]` - Add an "alert" alias for long running commands. Use like so: sleep 10; alert
 * `ebrc` - edit this .bashrc
-* `help` - Show help for this .bashrc file - UNDER development
+* `help` - Show help for this .bashrc file
 * `da` - Show date
 * `password` - generate list of random passwords
 
