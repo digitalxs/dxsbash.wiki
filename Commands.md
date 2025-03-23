@@ -29,7 +29,7 @@
 * cls='clear'
 * apt-get='sudo apt-get' - escalates privileges
 * multitail='multitail --no-repeat -c'
-* freshclam='sudo freshclam' - update anti-virus
+* freshclam='sudo freshclam' - update anti-virus (only if installed)
 * vi='vim' - editor vim
 * svi='sudo vi'
 * vis='vim "+set si"'
