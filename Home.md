@@ -45,4 +45,19 @@ The `.bashrc` file is a script that runs every time a new terminal session is st
 - **Auto-Install**: A function `install_bashrc_support()` to automatically install necessary utilities based on the system type.
 - **Configuration Editors**: Functions to edit important configuration files directly, e.g., `apacheconfig()` for Apache server configurations.
 
+### Uninstall dxsbash
+To uninstall, execute the following commands:
+```
+cd ~
+sudo ./reset-bash-profile.sh [username]
+```
+
+### Update dxsbash
+To update all files on dxsbash, execute the following commands:
+```
+cd ~
+./update-dxsbash.sh
+```
+
+
 
