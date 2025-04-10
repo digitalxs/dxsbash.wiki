@@ -1,3 +1,5 @@
+# Problems on Reinstall
+
 If you have to reinstall dxsbash, and you want to clean up things a bit:
 * Remove **dxsbash** and **linuxtoolbox** directories from your home folder:
  `rm -Rf ~/dxsbash && rm -Rf ~/linuxtoolbox`
