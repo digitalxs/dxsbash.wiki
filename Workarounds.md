@@ -6,3 +6,6 @@ If you have to reinstall dxsbash, and you want to clean up things a bit:
 * On Konsole, go to Settings > Manage Profiles and put Built-in [Read-only] as default and remove DXSBash profile, and then close Konsole.
 * Procede to [uninstall](https://github.com/digitalxs/dxsbash/wiki#uninstall)
 * Procede to [Installation](https://github.com/digitalxs/dxsbash/wiki/Installation).
+
+# Installation on Fedora
+DXSBash was entensively tested on Debian 12, on Fedora the support is partial and i put as a starter so someone else can work on it. Fork it!
